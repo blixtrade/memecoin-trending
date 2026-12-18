@@ -7,13 +7,13 @@ Trending memecoins, top gainers, losers, top volume and organic (real, not bot) 
   &nbsp;<a href="https://memecoinapi.com/keys"><b>Get an API key &rarr;</b></a>
 </p>
 
-![license](https://img.shields.io/badge/license-MIT-green) ![node](https://img.shields.io/badge/node-%3E%3D18-blue) ![deps](https://img.shields.io/badge/dependencies-0-brightgreen)
+[![npm version](https://img.shields.io/npm/v/memecoin-trending?color=14f195)](https://www.npmjs.com/package/memecoin-trending) [![npm downloads](https://img.shields.io/npm/dm/memecoin-trending)](https://www.npmjs.com/package/memecoin-trending) ![license](https://img.shields.io/badge/license-MIT-green) ![node](https://img.shields.io/badge/node-%3E%3D18-blue) ![deps](https://img.shields.io/badge/dependencies-0-brightgreen)
 
 ## Quick start
 
 ```bash
 export MEMECOINAPI_KEY=c2a_your_key        # PowerShell: $env:MEMECOINAPI_KEY="c2a_your_key"
-npx github:blixtrade/memecoin-trending --help
+npx memecoin-trending --help
 ```
 
 Make the key at [memecoinapi.com/keys](https://memecoinapi.com/keys). Each call costs a fraction of a cent from your credit; see [pricing](https://memecoinapi.com/pricing).
@@ -21,9 +21,9 @@ Make the key at [memecoinapi.com/keys](https://memecoinapi.com/keys). Each call 
 ## Use it from the terminal
 
 ```bash
-npx github:blixtrade/memecoin-trending
-npx github:blixtrade/memecoin-trending gainers --window 24h
-npx github:blixtrade/memecoin-trending organic --chain base
+npx memecoin-trending
+npx memecoin-trending gainers --window 24h
+npx memecoin-trending organic --chain base
 ```
 
 Add `--json` to any command for the raw answer.
@@ -40,7 +40,7 @@ nelson  $0.000595  +158.7%  +7527.0%  $558.4K  $1.24M   ChMSoitxHt2cYCqqJzQ3S5Zz
 ## Use it from Node
 
 ```bash
-npm install github:blixtrade/memecoin-trending
+npm install memecoin-trending
 ```
 
 ```js
