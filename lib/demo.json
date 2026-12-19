@@ -1,0 +1,69 @@
+{
+  "routes": {
+    "/v1/memecoin/trending?window=1h&limit=20": "trending",
+    "/v1/memecoin/gainers?window=24h&limit=5": "trending"
+  },
+  "args": {
+    "_": []
+  },
+  "fixtures": {
+    "trending": {
+      "window": "1h",
+      "coins": [
+        {
+          "mint": "65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring",
+          "name": "Rings",
+          "symbol": "Rings",
+          "price_usd": 0.001985258136901083,
+          "market_cap_usd": 1905087,
+          "liquidity_usd": 227958,
+          "volume_24h_usd": 365469,
+          "price_change_1h_pct": 19.17,
+          "price_change_24h_pct": -7.35,
+          "holders": 3296,
+          "launchpad": "met-dbc",
+          "graduated": true,
+          "created_at": "2026-11-10T18:52:00Z",
+          "image": "https://static.datapi.jup.ag/token-icons/321ae6c2445d96e3a6c9c5c74f660adb76157fc75df494baf3bb591b4e5d3c48.webp",
+          "organic_score": 66
+        },
+        {
+          "mint": "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat",
+          "name": "Chief Executive Cat",
+          "symbol": "CEO",
+          "price_usd": 0.00018689797181578214,
+          "market_cap_usd": 186898,
+          "liquidity_usd": 37288,
+          "volume_24h_usd": 389141,
+          "price_change_1h_pct": 109.17,
+          "price_change_24h_pct": 548.6,
+          "holders": 635,
+          "launchpad": "raydium-launchlab",
+          "graduated": true,
+          "created_at": "2026-11-27T23:10:25Z",
+          "image": "https://static.datapi.jup.ag/token-icons/bd9a9b8edc35755e8f70cf580a6e754a8cb71a653a73c90c893fa07b29a19f4b.webp",
+          "organic_score": 54
+        },
+        {
+          "mint": "ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump",
+          "name": "nelson",
+          "symbol": "nelson",
+          "price_usd": 0.0005953564681543356,
+          "market_cap_usd": 558391,
+          "liquidity_usd": 75328,
+          "volume_24h_usd": 1236757,
+          "price_change_1h_pct": 158.7,
+          "price_change_24h_pct": 7527.01,
+          "holders": 2767,
+          "launchpad": "pump.fun",
+          "graduated": true,
+          "created_at": "2026-11-28T16:51:40Z",
+          "image": "https://static.datapi.jup.ag/token-icons/3d9ef768df442db8105124196611bd60587b917f725e10b466621b59815666e6.webp",
+          "organic_score": 73
+        }
+      ],
+      "count": 5,
+      "source": "Jupiter's public token API."
+    }
+  }
+}

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="232" viewBox="0 0 820 232" role="img" aria-label="blixtrade/memecoin-trending — Trending memecoins, top gainers, losers, top volume and ">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0f19"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <rect width="820" height="232" rx="12" fill="url(#bg)" stroke="#1f2937" stroke-width="1.5"/>
+  <rect width="820" height="36" rx="12" fill="#161b26"/>
+  <rect y="24" width="820" height="12" fill="#161b26"/>
+  <circle cx="20" cy="18" r="5.5" fill="#ef4444"/>
+  <circle cx="38" cy="18" r="5.5" fill="#f59e0b"/>
+  <circle cx="56" cy="18" r="5.5" fill="#22c55e"/>
+  <text x="410" y="22" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12">blixtrade/memecoin-trending — Trending memecoins, top gainers, losers, top volume and </text>
+  <text x="22" y="68" fill="#38bdf8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="700">$&#160;memecoin-trending</text>
+  <text x="22" y="90" fill="#cbd5e1" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13">TICKER&#160;&#160;PRICE&#160;&#160;&#160;&#160;&#160;&#160;1H&#160;&#160;&#160;&#160;&#160;&#160;&#160;24H&#160;&#160;&#160;&#160;&#160;&#160;&#160;MCAP&#160;&#160;&#160;&#160;&#160;VOL&#160;24H&#160;&#160;MINT</text>
+  <text x="22" y="112" fill="#475569" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13">------&#160;&#160;---------&#160;&#160;-------&#160;&#160;--------&#160;&#160;-------&#160;&#160;-------&#160;&#160;-----------------------------...</text>
+  <text x="22" y="134" fill="#cbd5e1" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13">Rings&#160;&#160;&#160;$0.00199&#160;&#160;&#160;+19.2%&#160;&#160;&#160;-7.3%&#160;&#160;&#160;&#160;&#160;$1.91M&#160;&#160;&#160;$365.5K&#160;&#160;65iH8k736QNhuUHm1tt8X7yJXpJ51...</text>
+  <text x="22" y="156" fill="#cbd5e1" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13">CEO&#160;&#160;&#160;&#160;&#160;$0.000187&#160;&#160;+109.2%&#160;&#160;+548.6%&#160;&#160;&#160;$186.9K&#160;&#160;$389.1K&#160;&#160;FfpFYBVWHHHmAvh67A1xrQxZNGvUR...</text>
+  <text x="22" y="178" fill="#cbd5e1" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13">nelson&#160;&#160;$0.000595&#160;&#160;+158.7%&#160;&#160;+7527.0%&#160;&#160;$558.4K&#160;&#160;$1.24M&#160;&#160;&#160;ChMSoitxHt2cYCqqJzQ3S5ZzFmNVt...</text>
+</svg>
