@@ -1,3 +1,4 @@
+export { freeTrending } from './lib/free.js';
 import { call, addr, API, KEY_URL, MemecoinApiError } from './lib/client.js';
 import { usd, pct, num, short, ago, yes, table } from './lib/format.js';
 export { API, KEY_URL, MemecoinApiError };
@@ -17,6 +18,7 @@ export const view = (d) => table(d.coins || [], [
 ]);
 
 export async function run(args) {
+  if (args.free) { const { freeTrending } = await import('./lib/free.js'); const data = await freeTrending({ limit: Number(args.limit) || 20 }); return { data, text: view(data) }; }
   const data = await list(args._[0] || 'trending', { window: args.window || '1h', limit: Number(args.limit) || 20, chain: args.chain });
   return { data, text: view(data) };
 }
