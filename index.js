@@ -31,10 +31,13 @@ export function list(which = 'trending', { window = '1h', limit = 20, chain, ...
 }
 export const trending = (o) => list('trending', o);
 
-export const view = (d) => table(d.coins || [], [
-  ['TICKER', (c) => c.symbol], ['PRICE', (c) => usd(c.price_usd)], ['1H', (c) => pct(c.price_change_1h_pct)], ['24H', (c) => pct(c.price_change_24h_pct)],
-  ['MCAP', (c) => usd(c.market_cap_usd)], ['VOL 24H', (c) => usd(c.volume_24h_usd)], ['MINT', (c) => c.mint],
-]);
+export const view = (d) => {
+  if ((d.coins || []).length === 0) return 'No coins found.';
+  return table(d.coins, [
+    ['TICKER', (c) => c.symbol], ['PRICE', (c) => usd(c.price_usd)], ['1H', (c) => pct(c.price_change_1h_pct)], ['24H', (c) => pct(c.price_change_24h_pct)],
+    ['MCAP', (c) => usd(c.market_cap_usd)], ['VOL 24H', (c) => usd(c.volume_24h_usd)], ['MINT', (c) => c.mint],
+  ]);
+};
 
 export async function run(args) {
   const limit = parseLimit(args.limit);
