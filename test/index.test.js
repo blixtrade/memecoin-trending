@@ -1,6 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { run, list } from '../index.js';
+import { run, list, view } from '../index.js';
+
+test('view() returns a friendly empty-state message when no coins match', () => {
+  assert.equal(view({ coins: [] }), 'No coins found.');
+  assert.equal(view({}), 'No coins found.');
+});
 
 test('run() rejects invalid --window values before making API calls', async () => {
   for (const badWindow of ['2h', '10m', '', 'invalid']) {
