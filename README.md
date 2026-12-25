@@ -1,4 +1,23 @@
-# Trending Memecoins
+<p align="center">
+  <img src="assets/hero.svg" alt="Memecoin Trending" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/blixtrade/memecoin-trending/stargazers"><img src="https://img.shields.io/github/stars/blixtrade/memecoin-trending?style=for-the-badge&logo=github&color=9945ff&labelColor=0b101b" alt="Stars"></a>
+  <a href="https://github.com/blixtrade/memecoin-trending/actions"><img src="https://img.shields.io/github/actions/workflow/status/blixtrade/memecoin-trending/test.yml?style=for-the-badge&logo=githubactions&logoColor=white&label=CI&labelColor=0b101b" alt="CI"></a>
+  <img src="https://img.shields.io/badge/Dependencies-0-14f195?style=for-the-badge&labelColor=0b101b" alt="0 Dependencies">
+  <img src="https://img.shields.io/badge/Node-%E2%89%A518-5FA04E?style=for-the-badge&logo=node.js&logoColor=white&labelColor=0b101b" alt="Node">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-38bdf8?style=for-the-badge&labelColor=0b101b" alt="MIT"></a>
+</p>
+
+<p align="center">
+  <b><a href="https://blixtrade.github.io">🌐 Live Web Scanner</a></b> ·
+  <b><a href="https://github.com/blixtrade">🛠️ All 45+ Blix Trade Tools</a></b> ·
+  <b><a href="https://blixvip.com/?utm_source=github&utm_medium=memecoin-trending">⚡ Open BLIX (0% Fees)</a></b> ·
+  <b><a href="https://github.com/blixtrade/memecoin-trending/issues">🤝 Good First Issues</a></b>
+</p>
+
+---
 
 Trending memecoins, top gainers, losers, top volume and organic (real, not bot) volume on Solana and other chains, over 5m, 1h, 6h or 24h. CLI and Node library.
 
